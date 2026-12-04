@@ -1,27 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.langganantour.com/</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://www.langganantour.com/paket-wisata</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.langganantour.com/tentang-kami</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.langganantour.com/kontak</loc>
-    <lastmod>2026-12-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
+
+  <!-- Halaman utama -->
+  <url><loc>https://www.langganantour.com/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/sewa-mobil-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/sewa-mobil-dengan-sopir-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/open-trip-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/antar-jemput-bandara-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/tentang-kami</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/kontak</loc><lastmod>2026-12-04</lastmod></url>
+
+  <!-- Paket destinasi -->
+  <url><loc>https://www.langganantour.com/paket-wisata-kawah-ijen</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-ijen-bromo</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/open-trip-ijen-bromo</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-baluran</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-pulau-merah</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-teluk-hijau</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-alas-purwo</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-plengkung-g-land</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-pulau-tabuhan</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-sukamade</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-bangsring-underwater</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-kemiren-osing</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/paket-wisata-djawatan-benculuk</loc><lastmod>2026-12-04</lastmod></url>
+
+  <!-- Blog -->
+  <url><loc>https://www.langganantour.com/blog</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/jam-terbaik-ke-kawah-ijen</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/tips-melihat-blue-fire-ijen</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/biaya-wisata-ijen</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/itinerary-3-hari-2-malam-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/bulan-terbaik-ke-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/tempat-wisata-banyuwangi</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.langganantour.com/blog/rute-banyuwangi-ke-bromo</loc><lastmod>2026-12-04</lastmod></url>
+
 </urlset>
